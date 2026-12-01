@@ -22,12 +22,6 @@ on:
         description: Regenerate and replace existing results
         type: boolean
         default: false
-  schedule:
-    - cron: '0 0 * * 1-5'
-    - cron: '30 7 * * 1-5'
-    - cron: '0 12,13 * * 1-5'
-    - cron: '30 20,21 * * 1-5'
-    - cron: '15 2 * * 6'
 
 concurrency:
   group: market-archive
